@@ -1,5 +1,12 @@
 Welcome to the mpmcmcfun wiki!
 
+# Requirements
+1. IDL not run on a virtual machine (execute command doesn't work, which is critical)
+2. Astronomy library
+3. Coyote library (needed for plots)
+4. Astronomy library (needed for the example)
+5. the ability to write a file somewhere on your own machine.
+
 
 METROPOLIS-HASTINGS algorithm
 
@@ -11,3 +18,6 @@ METROPOLIS-HASTINGS algorithm
 6. go back to step 2 until you run out of iterations.
 7. calculate histogram w/ 50 elements
 8. fit gaussian to histogram to estimate best value and error.
+
+
+If you don't set the keyword `temp_filename` then a file is created "mcmc_test.txt" in your home folder.  If you set the keyword, it will be created there (you must name it as well, like temp_filename='bill/dir1/dir2/tempfile.txt')
