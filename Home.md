@@ -26,3 +26,5 @@ If you don't set the keyword `temp_filename` then a file is created "mcmc_test.t
 Every single parameter and calculated parameter are output with the format `F13.5`.  You can input your own format string with the `format_str` keyword, but it must contain the format for each variable.
 
 The output plots show the histogram and the guess for the gaussian (dashed line) and the actual gaussian fit (solid line).  The best fit value is in the top left and the sigma is below that.  If there is a second set of numbers, those are from the guess.  The number at the end of the plot title is the sigma of that parameter (so you can compare your input sigma to the output sigma)
+
+*Important:* your parinfo should contain `fixed`, `limited`,  `limits`, and `fixed` tags.  No more or fewer.  See lines 15-17 in the test program.
