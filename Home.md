@@ -21,3 +21,7 @@ METROPOLIS-HASTINGS algorithm
 
 
 If you don't set the keyword `temp_filename` then a file is created "mcmc_test.txt" in your home folder.  If you set the keyword, it will be created there (you must name it as well, like temp_filename='bill/dir1/dir2/tempfile.txt')
+
+Every single parameter and calculated parameter are output with the format `F13.5`.  You can input your own format string with the `format_str` keyword, but it must contain the format for each variable.
+
+The output plots show the histogram and the guess for the gaussian (dashed line) and the actual gaussian fit (solid line).
