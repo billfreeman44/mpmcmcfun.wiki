@@ -1,6 +1,6 @@
 Welcome to the mpmcmcfun wiki!
 
-# Requirements
+###  Requirements
 1. IDL not run on a virtual machine (execute command doesn't work, which is critical)
 2. Astronomy library
 3. Coyote library (needed for plots)
