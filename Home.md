@@ -1,5 +1,7 @@
 Welcome to the mpmcmcfun wiki!
 
+To install, navigate to any directory in your IDL path and type `>git clone https://github.com/billfreeman44/mpmcmcfun.git`
+
 ###  Requirements
 1. IDL not run on a virtual machine (execute command doesn't work, which is critical)
 2. Astronomy library
