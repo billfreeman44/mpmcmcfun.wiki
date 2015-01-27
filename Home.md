@@ -4,10 +4,8 @@ To install, navigate to any directory in your IDL path and type `>git clone http
 
 ###  Requirements
 1. IDL not run on a virtual machine (execute command doesn't work, which is critical)
-2. Astronomy library
 3. Coyote library (needed for plots)
 4. Astronomy library (needed for the example)
-5. the ability to write a file somewhere on your own machine.
 
 
 ### METROPOLIS-HASTINGS algorithm
