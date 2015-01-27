@@ -6,6 +6,7 @@ To install, navigate to any directory in your IDL path and type `>git clone http
 1. IDL not run on a virtual machine (execute command doesn't work, which is critical)
 3. Coyote library (needed for plots)
 4. Astronomy library (needed for the example)
+5. BMEP, another program of mine.  This program uses some of the little subroutines within that program. Put it in your path [https://github.com/billfreeman44/bmep](https://github.com/billfreeman44/bmep)
 
 
 ### METROPOLIS-HASTINGS algorithm
